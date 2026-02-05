@@ -1,0 +1,12 @@
+# JetBrains IDEs
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
